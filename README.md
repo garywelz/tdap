@@ -39,7 +39,7 @@ Unlike ATAP and GLMP at this stage, there is no corpus table or manuscript direc
 
 **130 papers, 100% embedded.** Grown by one-hop citation-graph expansion from the six confirmed seed papers, keeping candidates cited by 2+ seeds or citing a confirmed seed directly. Full method, every number, and every verification step: [`TDAP_BACKFILL_RECON_2026-09-19.md`](https://github.com/garywelz/copernicus-web/blob/main/papers/TDAP_BACKFILL_RECON_2026-09-19.md) in `copernicus-web` (a private repo; the link opens only with access). A further 65-paper hold list — broader background material from one seed's survey-style bibliography, plus everything reachable only from the four not-yet-confirmed tdap-q3 candidate seeds — awaits spot-check: [`docs/hold_list.md`](docs/hold_list.md).
 
-Known limits (detail in the recon doc above): the live Knowledge Engine toggle doesn't yet scope paper search to TDAP specifically (shared with GLMP/ATAP); a couple of DOI pairs point to the same underlying paper (kept as separate records, not deduplicated); a few titles carry unnormalized HTML or LaTeX artifacts from their source metadata; one seed (Scoccola et al.) has no DOI on file, only an arXiv id.
+Known limits (detail in the recon doc above): choosing TDAP in the live Knowledge Engine scopes paper retrieval on Browse, Search and Ask Questions to TDAP's tagged papers (since 2026-10-04, BULLETIN entry 017 in copernicus-governance), but not the Knowledge Map, and only `tdap-q1` and `tdap-q2` have tagged papers; a couple of DOI pairs point to the same underlying paper (kept as separate records, not deduplicated); a few titles carry unnormalized HTML or LaTeX artifacts from their source metadata; one seed (Scoccola et al.) has no DOI on file, only an arXiv id.
 
 ---
 
