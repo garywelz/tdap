@@ -32,13 +32,16 @@ to or tighten the shared rules, never loosen their invariants
 ## This repo
 
 - **The TDAP engine** — persistent cohomology and circular/toroidal coordinates. A
-  **shared engine**: Gary is PI; the domain collaborator
-  owns the research questions.
+  **hosted engine**: Gary is PI and, since 2026-12-12, its **interim owner**: he holds the
+  research questions and seeds until a domain researcher takes the role on
+  (`docs/OWNERSHIP.md`).
+- **`space/` is the source of the `tdap` Hugging Face Space.** Edit it here by pull
+  request; publishing it to Hugging Face is a gated step (`AGENT_ROLES.md`).
 - **This repo is public.** Never commit unpublished work, data, drafts, or advisor
   correspondence — the collaborator's or anyone's.
 - **If you are the collaborator's agent** (running in the collaborator's own Claude, Claude Code,
   or Cursor): the suite lanes don't apply to you; your instructions are
   `docs/project_instructions.md`. Propose changes by pull request; never push to `main`.
 - **If you are a suite agent:** `research_focus.json` questions change only with
-  the collaborator's confirmation — draft, don't decide. Corpus writes happen in `copernicus-web`
+  the owner's confirmation (Gary, while interim) — draft, don't decide. Corpus writes happen in `copernicus-web`
   tooling, not here.

@@ -6,7 +6,9 @@ TDAP is a new engine in the Copernicus science suite, alongside [GLMP](https://g
 
 *Gary Welz · CUNY Graduate Center / New Media Lab · [gwelz@gc.cuny.edu](mailto:gwelz@gc.cuny.edu)*
 
-TDAP's research questions come from a domain collaborator; the engine's corpus and infrastructure are maintained by Gary Welz.
+Gary Welz is TDAP's interim owner: he holds its research questions and seeds until a domain researcher takes the role on (see [`docs/OWNERSHIP.md`](docs/OWNERSHIP.md)). The engine's corpus and infrastructure are maintained by Gary Welz.
+
+**Browse TDAP:** the public page is the Hugging Face Space [garywelz/tdap](https://huggingface.co/spaces/garywelz/tdap), built from this repo's [`space/`](space/) folder.
 
 ---
 
@@ -22,10 +24,12 @@ Out of scope: topology used only as a generic feature-extraction step, with no q
 
 | | |
 |---|---|
-| **Open questions** | [`docs/research_focus.json`](docs/research_focus.json) — the engine's current questions and frontier. All three active questions are provisional as of 2026-09-19, pending the collaborator's confirmation. |
+| **Open questions** | [`docs/research_focus.json`](docs/research_focus.json) — the engine's current questions and frontier. All three active questions are provisional as of 2026-09-19, pending the owner's confirmation. |
 | **Seed papers** | [`docs/seed_papers.md`](docs/seed_papers.md) — the papers TDAP's citation-graph expansion grows from. Six confirmed (named by the collaborator); four additional tdap-q3 candidates still pending confirmation. The machine-readable record the Engine Onboarding loader reads is [`docs/seeds.csv`](docs/seeds.csv). |
 | **Claude Project instructions** | [`docs/project_instructions.md`](docs/project_instructions.md) — the canonical, paste-in instruction set for running a Claude Project against this repo (v0.3, 2026-09-19). |
 | **Hold list** | [`docs/hold_list.md`](docs/hold_list.md) — 65 candidate papers not yet added to the corpus, for the owners' review. |
+| **Ownership** | [`docs/OWNERSHIP.md`](docs/OWNERSHIP.md) — who owns TDAP now and how the role is handed on. |
+| **Hugging Face Space** | [`space/`](space/) — the source of the public page. Edit it here by pull request; the Space on Hugging Face is a published copy. |
 
 Unlike ATAP and GLMP at this stage, there is no corpus table or manuscript directory yet. Those get added once TDAP has its own chart or manuscript artifacts.
 
@@ -49,7 +53,7 @@ Known limits (detail in the recon doc above): the live Knowledge Engine toggle d
 
 ## Using TDAP inside your own Claude
 
-TDAP is a collaboration between a domain collaborator and Gary Welz (CUNY Graduate Center / New Media Lab), part of the Copernicus Knowledge Engine suite. If you use Claude, you can give it live access to this project's current state — it fetches directly from this repository, so it stays current automatically without any uploading or re-syncing.
+TDAP is part of the Copernicus Knowledge Engine suite, led for now by Gary Welz (CUNY Graduate Center / New Media Lab) as interim owner. If you use Claude, you can give it live access to this project's current state — it fetches directly from this repository, so it stays current automatically without any uploading or re-syncing.
 
 **Set it up once:**
 

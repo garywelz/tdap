@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TDAP — Topological Data Analysis Project</title>
+<style>
+  :root { --ink: #1d2433; --soft: #5a6478; --line: #dde2ea; --accent: #3949ab; --bg: #fbfcfe; --chip: #eef1fb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e6e9f0; --soft: #a3abbd; --line: #2e3545; --accent: #9fa8ff; --bg: #141821; --chip: #222a3d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .4rem; }
+  h2 { font-size: 1.2rem; margin: 2.4rem 0 .8rem; padding-bottom: .3rem; border-bottom: 1px solid var(--line); }
+  p, li { max-width: 46rem; }
+  a { color: var(--accent); }
+  .lede { font-size: 1.1rem; color: var(--soft); margin-top: 0; }
+  .q { border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1rem; margin: .8rem 0; }
+  .q .id { font: 600 .8rem/1 ui-monospace, monospace; color: var(--accent); }
+  .q p { margin: .4rem 0 .5rem; }
+  .chip { display: inline-block; background: var(--chip); border-radius: 999px; padding: .1rem .6rem; margin: .15rem .2rem 0 0; font-size: .82rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .93rem; }
+  th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; color: var(--soft); }
+  .status-proposed { color: var(--soft); font-style: italic; }
+  .note { color: var(--soft); font-size: .92rem; }
+  .limit { border-left: 3px solid var(--accent); padding: .2rem 0 .2rem .9rem; }
+  footer { margin-top: 3rem; color: var(--soft); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>TDAP — Topological Data Analysis Project</h1>
+  <p class="lede">An engine in the Copernicus science suite for persistent cohomology and the circular and toroidal coordinates it recovers from data.</p>
+
+  <p>A data set can carry a loop that no single measurement shows: a rhythm, a cycle of states, a recurrence. Persistent cohomology reads that loop from the shape of the data and can turn it into a coordinate, an angle on a circle or a torus. TDAP gathers the literature behind that construction so its questions can be read across fields that rarely cite each other: algebraic and computational topology, computational geometry, topological machine learning, dynamical systems, and biomedical and physiological data.</p>
+
+  <h2>Open questions</h2>
+  <p class="note" id="q-note">Loading the current questions from the TDAP repository…</p>
+  <div id="questions"></div>
+
+  <h2>Seed papers</h2>
+  <p>TDAP's corpus grows from these papers by following their citations. Confirmed seeds anchor the corpus; proposed seeds await the owner's review.</p>
+  <div id="seeds"><p class="note">Loading the seed list…</p></div>
+
+  <h2>The corpus</h2>
+  <p>As of 19 September 2026, TDAP holds a 130-paper, metadata-first corpus grown by one citation step from the six confirmed seeds, all 130 with embeddings. A further 65 candidates wait on a <a href="https://github.com/garywelz/tdap/blob/main/docs/hold_list.md">hold list</a> for the owner's review. The papers live in the suite's shared corpus and can be searched in the <a href="https://copernicus-frontend-phzp4ie2sq-uc.a.run.app/knowledge-engine">Copernicus Knowledge Engine</a>, where TDAP is one of the projects you can choose.</p>
+  <div class="limit">
+    <p><strong>Limits, stated plainly.</strong> Choosing TDAP in the Knowledge Engine changes its framing but does not yet restrict paper search to TDAP's corpus. The corpus is strong on foundations and thin on recent work that cites the seeds. All three questions are provisional, and TDAP has no chart collection or manuscript yet.</p>
+  </div>
+
+  <h2>Use TDAP in your own Claude</h2>
+  <p>Create a Claude Project with web access, paste in TDAP's <a href="https://github.com/garywelz/tdap/blob/main/docs/project_instructions.md">project instructions</a>, and fill in the bracketed items. The Project then reads TDAP's live files from GitHub, so it stays current without re-uploading anything.</p>
+
+  <h2>Join or comment</h2>
+  <p>TDAP welcomes researchers who want to shape its questions. Open an issue or a pull request on <a href="https://github.com/garywelz/tdap">github.com/garywelz/tdap</a>, or write to Gary Welz at <a href="mailto:gwelz@gc.cuny.edu">gwelz@gc.cuny.edu</a>. Gary holds the owner role for now and will hand it to a domain researcher who takes the questions on; see <a href="https://github.com/garywelz/tdap/blob/main/docs/OWNERSHIP.md">who owns TDAP</a>.</p>
+
+  <footer>
+    <p>Gary Welz · CUNY Graduate Center / New Media Lab · part of the Copernicus science suite, alongside <a href="https://github.com/garywelz/glmp">GLMP</a> and <a href="https://github.com/garywelz/atap">ATAP</a>. Contents dedicated to the public domain (CC0 1.0). Suite governance: <a href="https://github.com/garywelz/copernicus-governance">copernicus-governance</a>.</p>
+  </footer>
+</main>
+<script>
+(function () {
+  var BASE = "https://raw.githubusercontent.com/garywelz/tdap/main/docs/";
+  var REPO = "https://github.com/garywelz/tdap/blob/main/docs/";
+
+  function el(tag, attrs, text) {
+    var n = document.createElement(tag);
+    if (attrs) for (var k in attrs) n.setAttribute(k, attrs[k]);
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  function fail(target, file) {
+    target.textContent = "";
+    var p = el("p", { "class": "note" }, "This page could not load " + file + " just now. ");
+    var a = el("a", { href: REPO + file }, "Read it on GitHub");
+    p.appendChild(a);
+    p.appendChild(document.createTextNode("."));
+    target.appendChild(p);
+  }
+
+  // A small CSV reader: quoted fields may contain commas and doubled quotes.
+  function parseCSV(text) {
+    var rows = [], row = [], field = "", i = 0, q = false;
+    for (; i < text.length; i++) {
+      var c = text[i];
+      if (q) {
+        if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
+        else if (c === '"') q = false;
+        else field += c;
+      } else if (c === '"') q = true;
+      else if (c === ",") { row.push(field); field = ""; }
+      else if (c === "\n" || c === "\r") {
+        if (c === "\r" && text[i + 1] === "\n") i++;
+        row.push(field); field = "";
+        if (row.length > 1 || row[0] !== "") rows.push(row);
+        row = [];
+      } else field += c;
+    }
+    if (field !== "" || row.length) { row.push(field); rows.push(row); }
+    return rows;
+  }
+
+  fetch(BASE + "research_focus.json").then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    return r.json();
+  }).then(function (d) {
+    var note = document.getElementById("q-note");
+    var box = document.getElementById("questions");
+    var prov = (d.provisional_questions && d.provisional_questions.ids) || [];
+    note.textContent = "Read live from the TDAP repository" + (d.updated ? " (file last updated " + d.updated + ")" : "") + ".";
+    (d.active_questions || []).forEach(function (q) {
+      var card = el("div", { "class": "q" });
+      card.appendChild(el("span", { "class": "id" }, q.id + (prov.indexOf(q.id) >= 0 ? " · provisional" : "")));
+      card.appendChild(el("p", null, q.q));
+      (q.terms || []).forEach(function (t) { card.appendChild(el("span", { "class": "chip" }, t)); });
+      box.appendChild(card);
+    });
+  }).catch(function () {
+    document.getElementById("q-note").textContent = "";
+    fail(document.getElementById("questions"), "research_focus.json");
+  });
+
+  fetch(BASE + "seeds.csv").then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    return r.text();
+  }).then(function (text) {
+    var rows = parseCSV(text), head = rows.shift() || [];
+    var col = function (name) { return head.indexOf(name); };
+    var iT = col("title"), iD = col("doi"), iA = col("arxiv_id"), iQ = col("question_ids"), iS = col("status");
+    var box = document.getElementById("seeds");
+    box.textContent = "";
+    var table = el("table");
+    var tr = el("tr");
+    ["Paper", "Question", "Status"].forEach(function (h) { tr.appendChild(el("th", null, h)); });
+    table.appendChild(tr);
+    rows.forEach(function (r) {
+      var row = el("tr"), cell = el("td");
+      var href = r[iD] ? "https://doi.org/" + r[iD] : (r[iA] ? "https://arxiv.org/abs/" + r[iA] : null);
+      cell.appendChild(href ? el("a", { href: href }, r[iT]) : el("span", null, r[iT]));
+      row.appendChild(cell);
+      row.appendChild(el("td", null, r[iQ]));
+      row.appendChild(el("td", { "class": r[iS] === "proposed" ? "status-proposed" : "" }, r[iS]));
+      table.appendChild(row);
+    });
+    box.appendChild(table);
+  }).catch(function () { fail(document.getElementById("seeds"), "seeds.csv"); });
+})();
+</script>
+</body>
+</html>
