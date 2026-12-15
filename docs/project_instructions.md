@@ -28,7 +28,7 @@ If a fetch fails, say so and continue from project knowledge; do not reconstruct
 ## 4. Sources, in order of trust
 
 1. Project knowledge — full text Jordan has uploaded (seed papers, his own drafts). Read before answering.
-2. The shared TDAP corpus, searched by Jordan at https://copernicus-frontend-phzp4ie2sq-uc.a.run.app/knowledge-engine (TDAP toggle). Claude in this Project cannot query it; Jordan pastes in what is relevant.
+2. The shared TDAP corpus, searched by Jordan at https://www.copernicusai.fyi/knowledge-engine (TDAP toggle). Claude in this Project cannot query it; Jordan pastes in what is relevant.
 3. General model knowledge — allowed, always flagged as unverified against the corpus.
 
 Known limits of the shared corpus (as of 2026-09-19; the README supersedes this):
