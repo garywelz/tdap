@@ -2,7 +2,7 @@
 
 TDAP studies persistent cohomology and the circular/toroidal coordinates it recovers from data — and, downstream, where that machinery can detect cyclic or recurrent structure in domains that were not built with topology in mind.
 
-TDAP is a new engine in the Copernicus science suite, alongside [GLMP](https://github.com/garywelz/glmp) and [ATAP](https://github.com/garywelz/atap). This repository holds the engine's open questions. As of 2026-09-19, TDAP has a 130-paper metadata-first corpus (see **Corpus status** below) grown from six seed papers, following the acquisition and embedding pipeline already built for GLMP and ATAP in [copernicus-web](https://github.com/garywelz/copernicus-web) (a private repo). There is still no chart corpus; TDAP's one manuscript so far is the preprint below.
+TDAP is a new engine in the Copernicus science suite, alongside [GLMP](https://github.com/garywelz/glmp) and [ATAP](https://github.com/garywelz/atap). This repository holds the engine's open questions. As of 2026-12-29, TDAP has a 199-paper metadata-first corpus (see **Corpus status** below) grown from ten seed papers, following the acquisition and embedding pipeline already built for GLMP and ATAP in [copernicus-web](https://github.com/garywelz/copernicus-web) (a private repo). There is still no chart corpus; TDAP's one manuscript so far is the preprint below.
 
 *Gary Welz · CUNY Graduate Center / New Media Lab · [gwelz@gc.cuny.edu](mailto:gwelz@gc.cuny.edu)*
 
@@ -33,9 +33,9 @@ Out of scope: topology used only as a generic feature-extraction step, with no q
 | | |
 |---|---|
 | **Open questions** | [`docs/research_focus.json`](docs/research_focus.json) — the engine's current questions and frontier. All three active questions are provisional as of 2026-09-19, pending the owner's confirmation. |
-| **Seed papers** | [`docs/seed_papers.md`](docs/seed_papers.md) — the papers TDAP's citation-graph expansion grows from. Six confirmed (named by the collaborator); four additional tdap-q3 candidates still pending confirmation. The machine-readable record the Engine Onboarding loader reads is [`docs/seeds.csv`](docs/seeds.csv). |
+| **Seed papers** | [`docs/seed_papers.md`](docs/seed_papers.md) — the papers TDAP's citation-graph expansion grows from. Ten, all confirmed: six named by the collaborator, and four tdap-q3 seeds confirmed by Gary Welz as interim owner on 2026-12-29. The machine-readable record the Engine Onboarding loader reads is [`docs/seeds.csv`](docs/seeds.csv). |
 | **Claude Project instructions** | [`docs/project_instructions.md`](docs/project_instructions.md) — the canonical, paste-in instruction set for running a Claude Project against this repo (v0.3, 2026-09-19). |
-| **Hold list** | [`docs/hold_list.md`](docs/hold_list.md) — 65 candidate papers not yet added to the corpus, for the owners' review. |
+| **Hold list** | [`docs/hold_list.md`](docs/hold_list.md) — 65 papers held back in September 2026 and loaded into the corpus on 2026-12-29 on the owner's decision; kept as the record of what was held and why. |
 | **Ownership** | [`docs/OWNERSHIP.md`](docs/OWNERSHIP.md) — who owns TDAP now and how the role is handed on. |
 | **Hugging Face Space** | [`space/`](space/) — the source of the public page. Edit it here by pull request; the Space on Hugging Face is a published copy. |
 
@@ -43,11 +43,13 @@ Unlike ATAP and GLMP at this stage, there is no corpus table or manuscript direc
 
 ---
 
-## Corpus status (2026-09-19)
+## Corpus status (2026-12-29)
 
-**130 papers, 100% embedded.** Grown by one-hop citation-graph expansion from the six confirmed seed papers, keeping candidates cited by 2+ seeds or citing a confirmed seed directly. Full method, every number, and every verification step: [`TDAP_BACKFILL_RECON_2026-09-19.md`](https://github.com/garywelz/copernicus-web/blob/main/papers/TDAP_BACKFILL_RECON_2026-09-19.md) in `copernicus-web` (a private repo; the link opens only with access). A further 65-paper hold list — broader background material from one seed's survey-style bibliography, plus everything reachable only from the four not-yet-confirmed tdap-q3 candidate seeds — awaits spot-check: [`docs/hold_list.md`](docs/hold_list.md).
+**199 papers.** On 2026-12-29 the four tdap-q3 seeds were confirmed and written to the corpus, together with all 65 papers from the hold list, on the owner's decision: 69 new records, 130 before. The 69 new records get their embeddings from the nightly embedding run.
 
-Known limits (detail in the recon doc above): choosing TDAP in the live Knowledge Engine scopes paper retrieval on Browse, Search and Ask Questions to TDAP's tagged papers (since 2026-10-04, BULLETIN entry 017 in copernicus-governance), but not the Knowledge Map, and only `tdap-q1` and `tdap-q2` have tagged papers; a couple of DOI pairs point to the same underlying paper (kept as separate records, not deduplicated); a few titles carry unnormalized HTML or LaTeX artifacts from their source metadata; one seed (Scoccola et al.) has no DOI on file, only an arXiv id.
+The first 130 (2026-09-19, all embedded) were grown by one-hop citation-graph expansion from the six confirmed seed papers, keeping candidates cited by 2+ seeds or citing a confirmed seed directly. Full method, every number, and every verification step: [`TDAP_BACKFILL_RECON_2026-09-19.md`](https://github.com/garywelz/copernicus-web/blob/main/papers/TDAP_BACKFILL_RECON_2026-09-19.md) in `copernicus-web` (a private repo; the link opens only with access). The 65 papers held back then — broader background material from one seed's survey-style bibliography, plus everything reachable only from the four tdap-q3 seeds, which were not yet confirmed — are listed in [`docs/hold_list.md`](docs/hold_list.md).
+
+Known limits (detail in the recon doc above): choosing TDAP in the live Knowledge Engine scopes paper retrieval on Browse, Search and Ask Questions to TDAP's tagged papers (since 2026-10-04, BULLETIN entry 017 in copernicus-governance), but not the Knowledge Map; all three questions now have tagged papers; a couple of DOI pairs point to the same underlying paper (kept as separate records, not deduplicated); a few titles carry unnormalized HTML or LaTeX artifacts from their source metadata; one seed (Scoccola et al.) has no DOI on file, only an arXiv id.
 
 ---
 
