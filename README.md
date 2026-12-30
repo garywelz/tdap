@@ -2,13 +2,21 @@
 
 TDAP studies persistent cohomology and the circular/toroidal coordinates it recovers from data — and, downstream, where that machinery can detect cyclic or recurrent structure in domains that were not built with topology in mind.
 
-TDAP is a new engine in the Copernicus science suite, alongside [GLMP](https://github.com/garywelz/glmp) and [ATAP](https://github.com/garywelz/atap). This repository holds the engine's open questions. As of 2026-09-19, TDAP has a 130-paper metadata-first corpus (see **Corpus status** below) grown from six seed papers, following the acquisition and embedding pipeline already built for GLMP and ATAP in [copernicus-web](https://github.com/garywelz/copernicus-web) (a private repo) — there is still no chart corpus or manuscript.
+TDAP is a new engine in the Copernicus science suite, alongside [GLMP](https://github.com/garywelz/glmp) and [ATAP](https://github.com/garywelz/atap). This repository holds the engine's open questions. As of 2026-09-19, TDAP has a 130-paper metadata-first corpus (see **Corpus status** below) grown from six seed papers, following the acquisition and embedding pipeline already built for GLMP and ATAP in [copernicus-web](https://github.com/garywelz/copernicus-web) (a private repo). There is still no chart corpus; TDAP's one manuscript so far is the preprint below.
 
 *Gary Welz · CUNY Graduate Center / New Media Lab · [gwelz@gc.cuny.edu](mailto:gwelz@gc.cuny.edu)*
 
 Gary Welz is TDAP's interim owner: he holds its research questions and seeds until a domain researcher takes the role on (see [`docs/OWNERSHIP.md`](docs/OWNERSHIP.md)). The engine's corpus and infrastructure are maintained by Gary Welz.
 
 **Browse TDAP:** the public page is the Hugging Face Space [garywelz/tdap](https://huggingface.co/spaces/garywelz/tdap), built from this repo's [`space/`](space/) folder.
+
+## Preprint
+
+TDAP's first preprint draft is on Zenodo:
+
+Gary Welz, *Normalize before you lift: certified integer lifts for circular coordinates*, version 1, 23 December 2026. [doi:10.5281/zenodo.25578381](https://zenodo.org/records/25578381) (CC BY 4.0).
+
+It is a preprint and has not been peer reviewed.
 
 ---
 
