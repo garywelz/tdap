@@ -5,7 +5,7 @@ doi,question_ids,title,arxiv_id,admit_policy,status
 10.1007/s00454-004-1146-y,tdap-q2,"Computing Persistent Homology",,all_references,confirmed
 10.1140/epjds/s13688-017-0109-5,tdap-q2,"A roadmap for the computation of persistent homology",,all_references,confirmed
 10.1137/1.9781611978957.15,tdap-q2,"Distributed Computation of Persistent Cohomology",2410.16553,all_references,confirmed
-10.1007/s10208-014-9206-z,tdap-q3,"Sliding Windows and Persistence: An Application of Topological Methods to Signal Analysis",,strict,proposed
-10.1038/s41586-021-04268-7,tdap-q3,"Toroidal topology of population activity in grid cells",,strict,proposed
-10.1162/neco_a_01150,tdap-q3,"Decoding of Neural Data Using Cohomological Feature Extraction",,strict,proposed
-10.3389/fncom.2021.616748,tdap-q3,"Evaluating State Space Discovery by Persistent Cohomology in the Spatial Representation System",,strict,proposed
+10.1007/s10208-014-9206-z,tdap-q3,"Sliding Windows and Persistence: An Application of Topological Methods to Signal Analysis",,strict,confirmed
+10.1038/s41586-021-04268-7,tdap-q3,"Toroidal topology of population activity in grid cells",,strict,confirmed
+10.1162/neco_a_01150,tdap-q3,"Decoding of Neural Data Using Cohomological Feature Extraction",,strict,confirmed
+10.3389/fncom.2021.616748,tdap-q3,"Evaluating State Space Discovery by Persistent Cohomology in the Spatial Representation System",,strict,confirmed

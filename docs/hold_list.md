@@ -1,8 +1,8 @@
-# TDAP hold list — for the owners' review
+# TDAP hold list — loaded 2026-12-29
 
-65 candidate papers found by TDAP's citation-expansion pipeline, held back rather than added to the corpus. **Nothing on this list has been written anywhere** — these are proposals, not corpus members. They're held either because they're background material a broad survey cites for context rather than TDA content itself, or because they were only reachable from four candidate seed papers for a possible future question (tdap-q3, biomedical/physiological) that haven't been confirmed yet.
+**All 65 papers below were written to the corpus on 2026-12-29**, on the decision of Gary Welz as interim owner, together with the four tdap-q3 seeds (69 new records; TDAP went from 130 papers to 199). This page is kept as the record of what was held in September 2026 and why.
 
-**To respond**: mark each item keep or drop, then either reply to Gary directly, or open an issue or pull request on this repo, or through the onboarding form once it opens.
+65 candidate papers found by TDAP's citation-expansion pipeline, held back in September 2026 rather than added to the corpus. They're held either because they're background material a broad survey cites for context rather than TDA content itself, or because they were only reachable from four candidate seed papers for a possible future question (tdap-q3, biomedical/physiological) that haven't been confirmed yet.
 
 (Revised from an earlier, broader version per Claude Chat's title review.)
 
@@ -61,7 +61,7 @@ Broad background (small-world networks, clustering, physics) that the roadmap ci
 
 ## Reachable only from the four proposed Q3 seeds (31)
 
-These stay on hold until the owners confirm the four proposed seeds themselves.
+These were held until the four proposed seeds were confirmed (2026-12-29).
 
 - Generalized Linear Models -- `10.1007/978-1-4899-3242-6`, top_cited_in_seed, cited_by=16924
 - Mean shift: a robust approach toward feature space analysis -- `10.1109/34.1000236`, top_cited_in_seed, cited_by=11432

@@ -1,9 +1,9 @@
 {
   "project": "Topological Data Analysis Project",
-  "updated": "2026-09-19",
+  "updated": "2026-12-29",
 
   "provisional_questions": {
-    "note": "All three active_questions below are provisional pending the owners' confirmation. The seed papers (six confirmed, four proposed for tdap-q3) are recorded in docs/seeds.csv, the record the Engine Onboarding loader reads, and described in docs/seed_papers.md. A question's seed set is a separate, deliberate step and is never promoted into this file automatically.",
+    "note": "All three active_questions below are provisional pending the owners' confirmation. The seed papers (ten, all confirmed; the four for tdap-q3 on 2026-12-29) are recorded in docs/seeds.csv, the record the Engine Onboarding loader reads, and described in docs/seed_papers.md. A question's seed set is a separate, deliberate step and is never promoted into this file automatically.",
     "placeholders_note": "The terms, categories, horizons and mute lists in this file are placeholders of 2026-09-19, pending the owners' review.",
     "ids": ["tdap-q1", "tdap-q2", "tdap-q3"]
   },

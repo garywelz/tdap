@@ -1,6 +1,6 @@
 # TDAP seed papers
 
-Ten seed papers: six confirmed (tdap-q1 and tdap-q2) and four proposed (tdap-q3). [`seeds.csv`](seeds.csv) is the machine-readable record of these ten, with a `status` column (`confirmed` or `proposed`); it is the file the Engine Onboarding loader reads, and this page describes it. How each seed came to be chosen is under **Provenance** at the end.
+Ten seed papers, all confirmed: six for tdap-q1 and tdap-q2, and four for tdap-q3 (confirmed by Gary Welz as interim owner on 2026-12-29). [`seeds.csv`](seeds.csv) is the machine-readable record of these ten, with a `status` column (now `confirmed` for all ten); it is the file the Engine Onboarding loader reads, and this page describes it. How each seed came to be chosen is under **Provenance** at the end.
 
 All DOIs verified live against Crossref/OpenAlex/Semantic Scholar on 2026-09-19 (not from memory). The three questions in [`research_focus.json`](research_focus.json) remain provisional pending the owners' confirmation.
 
@@ -26,7 +26,7 @@ All six tdap-q1/q2 seeds use `admit_policy=all_references` (admit every resolvab
 
 ## tdap-q3 — cyclic/recurrent structure in biomedical or physiological data
 
-No confirmed seeds yet. Four candidates proposed on 2026-09-19 (status `proposed` in `seeds.csv`), DOIs verified live, **topical fit not yet confirmed by the owners**:
+Four seeds, proposed on 2026-09-19 with DOIs verified live, and confirmed by Gary Welz as interim owner on 2026-12-29 (status `confirmed` in `seeds.csv`). All four were written to the corpus that day:
 
 | Paper | DOI | Reference-list source |
 |---|---|---|
@@ -37,11 +37,15 @@ No confirmed seeds yet. Four candidates proposed on 2026-09-19 (status `proposed
 
 Notably, the Gardner et al. and Kang/Xu/Morozov papers already appear inside Scoccola et al.'s own reference list (via the Semantic Scholar lookup above) — independent cross-validation that they're topically adjacent to the tdap-q1 seed set, not just individually plausible.
 
+## Corpus status (2026-12-29)
+
+**199 papers.** On 2026-12-29, on the owner's decision, the four tdap-q3 seeds and all 65 hold-list papers were written to the corpus (69 new records; 63 through the citation-expansion script with the ten-seed file, and 2 that the expansion no longer surfaced, the Kuratowski chapter and the Lomb-Scargle paper, through the researcher-cited intake). Their embeddings come from the nightly embedding run.
+
 ## Corpus status (2026-09-19) — written and live
 
 **130 papers, 100% embedded — no longer a dry run.** After Claude Chat's title review found the round-2 filter too permissive in two directions (co-citation admitting candidates with no confirmed-seed parent; holding all of Otter et al.'s references too bluntly), the write set was narrowed to the six confirmed seeds plus 124 expansion candidates meeting a trust rule (cited by 2+ confirmed seeds, or citing a confirmed seed directly). All 124 verified admitted before writing; all written (1 as a merge onto a pre-existing GLMP paper, `pubmed_28459448`, which now carries `tdap-q2` alongside its original `glmp-q9` tag); all 129 new/updated docs embedded (`text-embedding-3-small`). Live-verified: the Statistics tab's "Papers by initiative" shows `tdap: 130`, and a real query ("circular coordinates from persistent cohomology") now returns 7 of its top 10 results as genuine TDAP records. Full method, every number, every check: `papers/TDAP_BACKFILL_RECON_2026-09-19.md` in `copernicus-web`.
 
-**Hold list (65 papers)**, not written, awaiting Jordan's/Mikael's spot-check: [`hold_list.md`](hold_list.md) — 24 papers moved out of the write set on review (4 flagged by Chat as "likely accept" on a closer look), 10 of Otter et al.'s off-topic background references, and 31 reachable only from the four not-yet-confirmed tdap-q3 candidate seeds.
+**Hold list (65 papers)**, not written in September; loaded on 2026-12-29 (see above): [`hold_list.md`](hold_list.md) — 24 papers moved out of the write set on review (4 flagged by Chat as "likely accept" on a closer look), 10 of Otter et al.'s off-topic background references, and 31 reachable only from the four not-yet-confirmed tdap-q3 candidate seeds.
 
 **Limits carried into the live corpus**: Otter et al.'s biomedical-application papers inherit the `tdap-q2` tag regardless of actual topic (re-taggable later); two DOI pairs point to the same underlying paper, kept as separate records (no dedup logic exists for this); a few titles carry unnormalized HTML or LaTeX artifacts (e.g. Perea's seed record title still has raw `$$\mathbb {Z}$$`); Scoccola et al.'s seed record has no `doi` field, only an `arxiv_id` (its DOI isn't indexed on Crossref at all).
 
@@ -54,4 +58,4 @@ Notably, the Gardner et al. and Kang/Xu/Morozov papers already appear inside Sco
 Which agent relayed what, kept for the record:
 
 - **The six tdap-q1/q2 seeds are confirmed — named by Jordan Matuszewski in his original email to Gary Welz (2026-09), not chosen by Claude Code.** Jordan's email named exact titles ("Perea, Sparse Circular Coordinates via Principal ℤ-Bundles"; "Scoccola et al., Toroidal Coordinates..."), which didn't reach Claude Code directly — an earlier hand-off relayed authors only ("Perea," "Scoccola et al."), so Claude Code independently searched Crossref and picked the same papers Jordan had already named, by title/topic match. Resolved 2026-09-19: the seed choices stand on Jordan's authority, not on that search.
-- **The four tdap-q3 seeds are Claude Chat's suggestions, DOI-verified by Claude Code, NOT yet confirmed by Jordan or Mikael Vejdemo-Johansson.**
+- **The four tdap-q3 seeds are Claude Chat's suggestions, DOI-verified by Claude Code, and confirmed by Gary Welz as interim owner on 2026-12-29.**
